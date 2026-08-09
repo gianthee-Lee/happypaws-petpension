@@ -17,9 +17,9 @@ export default function Footer() {
         </div>
         <div className={styles.footerInfo} style={{ wordBreak: 'keep-all' }}>
           <h3>Contact Us</h3>
-          <p>📍 {data.footer.address}</p>
-          <p>📞 예약문의: <span style={{ whiteSpace: 'nowrap' }}>{data.footer.phone}</span></p>
-          <p>🕒 운영시간: <span style={{ wordBreak: 'keep-all' }}>{data.footer.hours}</span></p>
+          <p>주소: {data.footer.address}</p>
+          <p>예약문의: <span style={{ whiteSpace: 'nowrap' }}>{data.footer.phone}</span></p>
+          <p>운영시간: <span style={{ wordBreak: 'keep-all' }}>{data.footer.hours}</span></p>
         </div>
         <div className={styles.footerSocial} style={{ wordBreak: 'keep-all' }}>
           <h3>Follow Us</h3>

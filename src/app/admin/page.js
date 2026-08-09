@@ -151,7 +151,7 @@ export default function Admin() {
 
           {activeTab === 'Home' && (
             <div style={sectionStyle}>
-              <h2>🏠 메인 페이지 (Home)</h2>
+              <h2>메인 페이지 (Home)</h2>
               <label style={labelStyle}>메인 타이틀 1</label>
               <input type="text" style={inputStyle} value={formData.home.heroTitle1} onChange={e => handleNestedChange('home', 'heroTitle1', e.target.value)} />
               <label style={labelStyle}>메인 타이틀 2 (강조)</label>
@@ -169,7 +169,7 @@ export default function Admin() {
 
           {activeTab === 'About' && (
             <div style={sectionStyle}>
-              <h2>🏡 소개 (About)</h2>
+              <h2>소개 (About)</h2>
               <label style={labelStyle}>소개 제목</label>
               <input type="text" style={inputStyle} value={formData.about.title} onChange={e => handleNestedChange('about', 'title', e.target.value)} />
               <label style={labelStyle}>소개 문구 1</label>
@@ -181,7 +181,7 @@ export default function Admin() {
 
           {activeTab === 'Rooms' && (
             <div style={sectionStyle}>
-              <h2>🛏️ 객실 관리 (Rooms)</h2>
+              <h2>객실 관리 (Rooms)</h2>
               {formData.rooms.map((room, idx) => (
                 <div key={room.id} style={{ backgroundColor: '#fff', padding: '15px', borderRadius: '8px', border: '1px solid #eee', marginBottom: '20px' }}>
                   <input type="text" style={inputStyle} value={room.name} onChange={e => handleArrayChange('rooms', idx, 'name', e.target.value)} placeholder="객실명" />
@@ -214,7 +214,7 @@ export default function Admin() {
 
           {activeTab === 'Facilities' && (
             <div style={sectionStyle}>
-              <h2>🏊 부대시설 (Facilities)</h2>
+              <h2>부대시설 (Facilities)</h2>
               {formData.facilities.map((f, idx) => (
                 <div key={f.id} style={{ backgroundColor: '#fff', padding: '15px', borderRadius: '8px', border: '1px solid #eee', marginBottom: '20px' }}>
                   <div style={{ display: 'flex', gap: '10px' }}>
@@ -251,7 +251,7 @@ export default function Admin() {
 
           {activeTab === 'Location' && (
             <div style={sectionStyle}>
-              <h2>📍 오시는 길 (Location)</h2>
+              <h2>오시는 길 (Location)</h2>
               <label style={labelStyle}>주소</label>
               <input type="text" style={inputStyle} value={formData.location.address} onChange={e => handleNestedChange('location', 'address', e.target.value)} />
               <label style={labelStyle}>찾아오는 방법</label>
@@ -263,7 +263,7 @@ export default function Admin() {
 
           {activeTab === 'Reservation' && (
             <div style={sectionStyle}>
-              <h2>📅 예약 안내 (Reservation)</h2>
+              <h2>예약 안내 (Reservation)</h2>
               <label style={labelStyle}>예약 안내 문구</label>
               <textarea style={{ ...inputStyle, height: '60px' }} value={formData.reservation.notice} onChange={e => handleNestedChange('reservation', 'notice', e.target.value)} />
               <label style={labelStyle}>체크인/체크아웃 시간</label>

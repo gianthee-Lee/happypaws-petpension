@@ -30,14 +30,14 @@ export default function Reservation() {
         <div>
           <FadeInUp>
             <div className={styles.quickCard}>
-              <h3>📞 전화 문의</h3>
+              <h3>전화 문의</h3>
               <p>{data.footer.phone}</p>
               <a href={`tel:${data.footer.phone}`} className="btn-outline" style={{ width: '100%', textAlign: 'center' }}>전화 걸기</a>
             </div>
           </FadeInUp>
           <FadeInUp delay={0.1}>
             <div className={styles.quickCard}>
-              <h3>💬 카카오톡 문의</h3>
+              <h3>카카오톡 문의</h3>
               <p>실시간 채팅으로 빠르게 답변드려요</p>
               <a href={data.footer.kakaotalk} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ width: '100%', textAlign: 'center' }}>카카오톡 상담하기</a>
             </div>
